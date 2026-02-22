@@ -1,0 +1,688 @@
+.navbar-brand {
+  height: 70px;
+  /* adjust as needed */
+  width: auto;
+}
+
+.navbar-brand h2 strong {
+  font-family: Georgia, 'Times New Roman', Times, serif;
+}
+
+/* Center navbar links */
+.navbar-nav {
+  margin: 0 auto;
+  /* centers the ul */
+  display: flex;
+  gap: 100px;
+  /* space between links */
+}
+
+#about {
+  scroll-margin-top: 80px;
+}
+
+
+/* Make carousel height adjust automatically */
+#carouselExampleSlidesOnly .carousel-inner {
+  max-height: 500px;
+  /* optional max height */
+}
+
+#carouselExampleSlidesOnly .carousel-item img {
+  width: 100%;
+  height: auto;
+  /* maintain aspect ratio */
+  object-fit: contain;
+  /* show full image without cutting */
+}
+
+/* Optional: faster slide */
+#carouselExampleSlidesOnly .carousel-item {
+  transition: transform 0.4s ease-in-out;
+}
+
+
+
+/* Ensure all cards are equal height */
+#menu .card {
+  height: 100%;
+  display: flex;
+  flex-direction: column;
+}
+
+/* Fix image size for all cards */
+#menu .card-img-top {
+  width: 100%;
+  height: 220px;
+  /* same height for all images */
+  object-fit: cover;
+  /* keeps image proportional */
+}
+
+/* Make card body flexible */
+#menu .card-body {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+}
+
+/* Keep titles consistent */
+#menu .card-title {
+  min-height: 48px;
+  font-weight: 600;
+}
+
+/* Short, equal-length descriptions */
+#menu .card-text {
+  font-size: 0.95rem;
+  color: #555;
+  display: -webkit-box;
+  -webkit-line-clamp: 2;
+  /* show only 2 lines */
+  -webkit-box-orient: vertical;
+  overflow: hidden;
+  min-height: 48px;
+}
+
+/* Price styling */
+#menu .fw-bold {
+  font-size: 1.1rem;
+  margin-top: auto;
+}
+
+/* Button full width for uniform look */
+#menu .btn {
+  width: 100%;
+}
+
+
+
+
+.how-to-order {
+  padding: 60px 20px;
+  background: #fff7e6;
+  text-align: center;
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+.how-to-order h2 {
+  font-size: 2rem;
+  margin-bottom: 10px;
+  color: #d35400;
+}
+
+.how-to-order .highlight {
+  font-size: 1.1rem;
+  color: #e67e22;
+  margin-bottom: 40px;
+}
+
+.steps {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 30px;
+  margin-bottom: 40px;
+}
+
+.step {
+  background: #fff3e0;
+  border-radius: 12px;
+  padding: 20px;
+  flex: 1 1 250px;
+  max-width: 300px;
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.step:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.15);
+}
+
+.step .icon {
+  font-size: 2.5rem;
+  display: block;
+  margin-bottom: 15px;
+}
+
+.step h3 {
+  font-size: 1.2rem;
+  margin-bottom: 10px;
+  color: #d35400;
+}
+
+.step p {
+  font-size: 1rem;
+  color: #555;
+}
+
+.order-btn {
+  display: inline-block;
+  background: #25d366;
+  /* WhatsApp green */
+  color: #fff;
+  padding: 15px 30px;
+  border-radius: 50px;
+  font-size: 1rem;
+  text-decoration: none;
+  font-weight: bold;
+  transition: background 0.3s ease;
+}
+
+.order-btn:hover {
+  background: #1ebe57;
+}
+
+
+
+.ramzan-special {
+  padding: 60px 20px;
+  background: #fff3f0;
+  text-align: center;
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+.ramzan-special h2 {
+  font-size: 2rem;
+  margin-bottom: 10px;
+  color: #c0392b;
+}
+
+.ramzan-special .highlight {
+  font-size: 1.1rem;
+  color: #e74c3c;
+  margin-bottom: 40px;
+}
+
+.special-items {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 30px;
+  margin-bottom: 40px;
+}
+
+.special-item {
+  background: #fdecea;
+  border-radius: 12px;
+  padding: 20px;
+  flex: 1 1 250px;
+  max-width: 300px;
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.special-item:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.15);
+}
+
+.special-item .icon {
+  font-size: 2.5rem;
+  display: block;
+  margin-bottom: 15px;
+}
+
+.special-item h3 {
+  font-size: 1.2rem;
+  margin-bottom: 10px;
+  color: #c0392b;
+}
+
+.special-item p {
+  font-size: 1rem;
+  color: #555;
+}
+
+.order-btn {
+  display: inline-block;
+  background: #25d366;
+  /* WhatsApp green */
+  color: #fff;
+  padding: 15px 30px;
+  border-radius: 50px;
+  font-size: 1rem;
+  text-decoration: none;
+  font-weight: bold;
+  transition: background 0.3s ease;
+}
+
+.order-btn:hover {
+  background: #1ebe57;
+}
+
+
+.section-title {
+  font-weight: 700;
+  font-size: 2.3rem;
+}
+
+.section-subtitle {
+  color: #777;
+  margin-top: 10px;
+}
+
+.feature-card {
+  background: #fff;
+  padding: 30px;
+  border-radius: 16px;
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.08);
+  transition: all 0.3s ease;
+  height: 100%;
+}
+
+.feature-card:hover {
+  transform: translateY(-8px);
+  box-shadow: 0 15px 40px rgba(0, 0, 0, 0.15);
+}
+
+.feature-card .emoji {
+  font-size: 40px;
+  display: block;
+  margin-bottom: 15px;
+}
+
+.review-card {
+  background: #fff;
+  padding: 25px;
+  border-radius: 14px;
+  box-shadow: 0 8px 25px rgba(0, 0, 0, 0.08);
+  transition: 0.3s;
+}
+
+.review-card:hover {
+  transform: scale(1.03);
+}
+
+.stars {
+  color: #f5b301;
+  font-size: 20px;
+}
+
+.final-cta {
+  background: linear-gradient(135deg, #0f5132, #198754);
+  color: #fff;
+}
+
+.cta-btn {
+  display: inline-block;
+  margin-top: 20px;
+  padding: 14px 40px;
+  background: #fff;
+  color: #0f5132;
+  border-radius: 30px;
+  font-weight: 600;
+  text-decoration: none;
+  transition: 0.3s;
+}
+
+.cta-btn:hover {
+  background: #f8f9fa;
+  transform: scale(1.05);
+}
+
+
+
+
+
+.site-footer {
+  background: #0f5132;
+  color: #eaeaea;
+  padding: 60px 0 20px;
+}
+
+.footer-box h3,
+.footer-box h4 {
+  color: #fff;
+  margin-bottom: 20px;
+  font-weight: 600;
+}
+
+.footer-logo {
+  font-size: 1.8rem;
+  font-weight: 700;
+}
+
+.footer-box p {
+  font-size: 0.95rem;
+  line-height: 1.7;
+}
+
+.footer-links {
+  list-style: none;
+  padding: 0;
+}
+
+.footer-links li {
+  margin-bottom: 10px;
+}
+
+.footer-links a {
+  color: #dcdcdc;
+  text-decoration: none;
+  transition: 0.3s;
+}
+
+.footer-links a:hover {
+  color: #fff;
+  padding-left: 5px;
+}
+
+.footer-btn {
+  display: inline-block;
+  margin-top: 15px;
+  padding: 12px 25px;
+  background: #198754;
+  color: #fff;
+  border-radius: 30px;
+  text-decoration: none;
+  font-weight: 600;
+  transition: 0.3s;
+}
+
+.footer-btn:hover {
+  background: #20c997;
+  transform: scale(1.05);
+}
+
+.footer-bottom {
+  border-top: 1px solid rgba(255, 255, 255, 0.15);
+  margin-top: 40px;
+  padding-top: 15px;
+  text-align: center;
+  font-size: 0.9rem;
+  color: #ccc;
+}
+
+
+
+
+
+/* Prevent horizontal scroll */
+html,
+body {
+  overflow-x: hidden;
+}
+
+/* Smooth anchor scrolling */
+html {
+  scroll-behavior: smooth;
+}
+
+@media (max-width: 991px) {
+  .navbar-brand h2 {
+    font-size: 1.5rem;
+  }
+
+  .navbar-nav {
+    text-align: center;
+    padding-top: 10px;
+  }
+
+  .navbar-nav .nav-link {
+    padding: 12px 0;
+    font-size: 1.1rem;
+  }
+}
+
+
+.carousel img {
+  height: 80vh;
+  object-fit: cover;
+}
+
+@media (max-width: 768px) {
+  .carousel img {
+    height: 45vh;
+  }
+
+  /* Small screens: stack vertically from 550px to 300px */
+  @media (max-width: 550px) and (min-width: 300px) {
+    #about h2 {
+      text-align: center;
+      margin-bottom: 15px;
+    }
+
+    #about .row.align-items-center {
+      flex-direction: column;
+      text-align: center;
+    }
+
+    #about .col-md-6 {
+      width: 100%;
+      max-width: 100%;
+    }
+
+    #about img {
+      display: block;
+      margin: 0 auto 15px;
+      width: 90%;
+      height: auto;
+      border-radius: 12px;
+    }
+
+    #about .about-text {
+      font-size: 0.95rem;
+      line-height: 1.5;
+      text-align: center;
+    }
+  }
+
+  /* Hide image on screens 770px and below */
+  @media (max-width: 770px) {
+    #about img {
+      display: none;
+    }
+  }
+
+}
+
+.card img {
+  height: 220px;
+  object-fit: cover;
+}
+
+@media (max-width: 768px) {
+  .card img {
+    height: 200px;
+  }
+
+  .card-title {
+    font-size: 1.1rem;
+  }
+
+  .card-text {
+    font-size: 0.95rem;
+  }
+
+  .card .btn {
+    width: 100%;
+  }
+}
+
+/* how to order */
+
+
+
+/* Center "How to Order" section from 660px down to 410px */
+@media (max-width: 660px) and (min-width: 410px) {
+  .how-to-order {
+    text-align: center;
+    /* center all text */
+    padding-left: 15px;
+    /* small side padding */
+    padding-right: 15px;
+    background-color: white;
+
+  }
+
+  .how-to-order .steps {
+    flex-direction: column;
+    /* stack steps vertically */
+    align-items: center;
+    /* center each step */
+    gap: 20px;
+
+  }
+
+  .how-to-order .step {
+    max-width: 300px;
+    /* optional: limit step width */
+    margin: 0 auto 20px;
+    /* center each step card */
+    background-color: white;
+
+  }
+  .how-to-order .icon {
+    font-size: 40px;
+    /* bigger icons if needed */
+    display: block;
+    margin-bottom: 10px;
+  }
+
+  .how-to-order h2 {
+    font-size: 1.8rem;
+  }
+
+  .how-to-order p.highlight {
+    font-size: 1rem;
+  }
+
+  .how-to-order .btn.order-btn {
+    width: 80%;
+    /* button centered & responsive */
+    margin: 20px auto 0;
+  }
+}
+
+
+/* Background should be white from 500px to 200px */
+@media (max-width: 500px) and (min-width: 200px) {
+  .how-to-order {
+    background-color: white;
+  }
+
+  .how-to-order .step {
+    background-color: white;
+  }
+}
+
+
+/* ramzan special */
+/* Center "Ramzan Special" section from 660px down to 410px */
+@media (max-width: 660px) and (min-width: 410px) {
+  .ramzan-special {
+    text-align: center;
+    /* center all text */
+    padding-left: 15px;
+    padding-right: 15px;
+    background-color: white;
+  }
+
+  .ramzan-special h2 {
+    font-size: 1.8rem;
+    /* responsive heading */
+    margin-bottom: 15px;
+  }
+
+  .ramzan-special p.highlight {
+    font-size: 1rem;
+    /* smaller subtitle */
+    margin-bottom: 25px;
+  }
+
+  .special-items {
+    display: flex;
+    flex-direction: column;
+    /* stack items vertically */
+    align-items: center;
+    /* center each item */
+    gap: 20px;
+  }
+
+  .special-item {
+    max-width: 320px;
+    /* limit width for small screens */
+    margin: 0 auto;
+    padding: 20px;
+    text-align: center;
+    /* background: #fff;            optional card style */
+    border-radius: 12px;
+    box-shadow: 0 8px 25px rgba(0, 0, 0, 0.08);
+    background-color: white;
+  }
+
+  .special-item .icon {
+    font-size: 40px;
+    display: block;
+    margin-bottom: 10px;
+  }
+
+  .special-item h3 {
+    font-size: 1.2rem;
+    margin-bottom: 10px;
+  }
+
+  .special-item p {
+    font-size: 0.95rem;
+  }
+}
+
+/* Ramzan Special background white from 500px to 200px */
+@media (max-width: 500px) and (min-width: 200px) {
+  .ramzan-special {
+    background-color: white;
+  }
+
+  .special-item {
+    background-color: white;
+  }
+}
+
+/* why choose us */
+
+@media (max-width: 768px) {
+  .feature-card {
+    margin-bottom: 20px;
+  }
+
+  .section-title {
+    font-size: 1.8rem;
+  }
+
+  .section-subtitle {
+    font-size: 0.95rem;
+  }
+}
+
+/* customer reviews */
+
+@media (max-width: 768px) {
+  .review-card {
+    margin-bottom: 20px;
+  }
+
+  .stars {
+    font-size: 1.2rem;
+  }
+}
+
+/* footer */
+
+@media (max-width: 768px) {
+  .site-footer {
+    text-align: center;
+  }
+
+  .footer-box {
+    margin-bottom: 30px;
+  }
+
+  .footer-links li {
+    margin-bottom: 8px;
+  }
+
+  .footer-btn {
+    width: 100%;
+    text-align: center;
+  }
+}

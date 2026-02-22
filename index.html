@@ -1,0 +1,365 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Ramzan Food | Order Online</title>
+  <link rel="stylesheet" href="style.css">
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css">
+
+</head>
+
+<body>
+  <nav class="navbar navbar-expand-lg bg-body-tertiary">
+    <div class="container-fluid">
+      <a class="navbar-brand" href="#">
+        <h2><strong>Taj Foods</strong></h2>
+      </a>
+      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarSupportedContent"
+        aria-controls="navbarSupportedContent" aria-expanded="false" aria-label="Toggle navigation">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+
+      <div class="collapse navbar-collapse" id="navbarSupportedContent">
+        <ul class="navbar-nav">
+          <li class="nav-item">
+            <a class="nav-link active" aria-current="page" href="#">Home</a>
+          </li>
+          <li class="nav-item">
+            <a class="nav-link active" href="#about">About</a>
+          </li>
+
+          <li class="nav-item">
+            <a class="nav-link active" href="#how-to-order">How to order</a>
+          </li>
+          <li class="nav-item">
+            <a class="nav-link active" href="#why-choose-us">Why Choose Us</a>
+          </li>
+          <li class="nav-item">
+            <a class="nav-link active" href="#customer-reviews">Customer Reviews</a>
+          </li>
+
+
+        </ul>
+      </div>
+    </div>
+  </nav>
+
+  <div id="carouselExampleSlidesOnly" class="carousel slide" data-bs-ride="carousel" data-bs-interval="2000">
+    <div class="carousel-inner">
+      <div class="carousel-item active">
+        <img src="c-3.jpg" class="d-block w-100" alt="...">
+      </div>
+      <div class="carousel-item">
+        <img src="c-4.jpg" class="d-block w-100" alt="...">
+      </div>
+
+    </div>
+  </div>
+
+  <br><br><br><br><br>
+  <section id="about" class="py-5">
+    <div class="container">
+      <div class="row align-items-center">
+        <div class="col-md-6">
+          <img src="about-img.jpg" class="img-fluid rounded" alt="">
+        </div>
+        <div class="col-md-6">
+          <h2>About Us</h2>
+          <p><i>"We take pride in preparing delicious homemade meals using only the freshest, high-quality ingredients.
+              Each dish is crafted following traditional recipes that have been perfected over generations, ensuring an
+              authentic, mouth-watering taste that feels just like home..."</i></p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+
+
+  <section id="menu" class="py-5 bg-light">
+    <div class="container">
+      <h2 class="text-center mb-5">Our Menu</h2>
+      <div class="row g-4">
+
+        <!-- Item 1 -->
+        <div class="col-md-4">
+          <div class="card h-100 shadow-sm">
+            <img src="mint-roll.jpg" class="card-img-top" alt="Chicken Biryani">
+            <div class="card-body d-flex flex-column">
+              <h5 class="card-title">Chicken Crispy Rolls</h5>
+              <p class="card-text">Crispy rolls filled with juicy chicken, spices, and fresh herbs.</p>
+              <p class="fw-bold" data-price="550">6 pcs – Rs. 349</p>
+              <a href="#" class="btn btn-primary mt-auto order-btn">Order Now</a>
+
+            </div>
+          </div>
+        </div>
+
+        <!-- Item 2 -->
+        <div class="col-md-4">
+          <div class="card h-100 shadow-sm">
+            <img src="b-samosa.jpg" class="card-img-top" alt="Vegetable Curry">
+            <div class="card-body d-flex flex-column">
+              <h5 class="card-title">Beef Samosa</h5>
+              <p class="card-text">Golden fried samosas stuffed with flavorful minced beef.</p>
+              <p class="fw-bold" data-price="550">6 pcs – Rs. 349</p>
+              <a href="#" class="btn btn-primary mt-auto order-btn">Order Now</a>
+            </div>
+          </div>
+        </div>
+
+        <!-- Item 3 -->
+        <div class="col-md-4">
+          <div class="card h-100 shadow-sm">
+            <img src="b-patties.jpg" class="card-img-top" alt="Homemade Pizza">
+            <div class="card-body d-flex flex-column">
+              <h5 class="card-title">Box Patties</h5>
+              <p class="card-text">Crispy Box patties filled with seasoned meat, vegetables and spices.</p>
+              <p class="fw-bold" data-price="550">6 pcs – Rs. 299 </p>
+              <a href="#" class="btn btn-primary mt-auto order-btn">Order Now</a>
+
+            </div>
+          </div>
+        </div>
+
+        <!-- Add more items by duplicating the col-md-4 block -->
+
+
+
+        <!-- Item 1 -->
+        <div class="col-md-4">
+          <div class="card h-100 shadow-sm">
+            <img src="stick-boti.jpg" class="card-img-top" alt="Chicken Biryani">
+            <div class="card-body d-flex flex-column">
+              <h5 class="card-title">Chicken Stick Boti</h5>
+              <p class="card-text">Tender, spice-rich chicken with a juicy texture and rich desi flavor.</p>
+              <p class="fw-bold" data-price="550">6 pcs – Rs. 549</p>
+              <a href="#" class="btn btn-primary mt-auto order-btn">Order Now</a>
+
+            </div>
+          </div>
+        </div>
+
+        <!-- Item 2 -->
+        <div class="col-md-4">
+          <div class="card h-100 shadow-sm">
+            <img src="rolls.jpg" class="card-img-top" alt="Vegetable Curry">
+            <div class="card-body d-flex flex-column">
+              <h5 class="card-title">Chicken Mint Roll</h5>
+              <p class="card-text">Crispy rolls filled with juicy chicken and a refreshing minty twist in every bite..
+              </p>
+              <p class="fw-bold" data-price="550">6 pcs – Rs. 599</p>
+              <a href="#" class="btn btn-primary mt-auto order-btn">Order Now</a>
+
+            </div>
+          </div>
+        </div>
+
+        <!-- Item 3 -->
+        <div class="col-md-4">
+          <div class="card h-100 shadow-sm">
+            <img src="bbq_sam.jpg" class="card-img-top" alt="Homemade Pizza">
+            <div class="card-body d-flex flex-column">
+              <h5 class="card-title">Chicken BBQ Samosa</h5>
+              <p class="card-text">Smoky BBQ-flavored chicken wrapped in a crispy golden samosa with bold desi taste.
+              </p>
+              <p class="fw-bold" data-price="550">6 pcs – Rs. 349</p>
+              <a href="#" class="btn btn-primary mt-auto order-btn">Order Now</a>
+
+            </div>
+          </div>
+        </div>
+
+        <!-- Add more items by duplicating the col-md-4 block -->
+
+      </div>
+    </div>
+  </section>
+
+  </div>
+  </div>
+  </section>
+
+
+
+
+  <section id="how-to-order" class="how-to-order">
+    <div class="container">
+      <h2>How to Order Your Favorite Homemade Meals</h2>
+      <p class="highlight">👉 Quick & Easy Steps – Removes Confusion & Boosts Orders!</p>
+
+      <div class="steps">
+        <div class="step">
+          <span class="icon">🍽️</span>
+          <h3>Select Your Item</h3>
+          <p>Browse our delicious homemade menu and pick your favorite dishes.</p>
+        </div>
+        <div class="step">
+          <span class="icon">🛒</span>
+          <h3>Click "Order Now"</h3>
+          <p>Place your order instantly with just a click – simple & hassle-free.</p>
+        </div>
+        <div class="step">
+          <span class="icon">💬</span>
+          <h3>Chat on WhatsApp</h3>
+          <p>Confirm your order or ask questions via WhatsApp for faster service.</p>
+        </div>
+      </div>
+
+        <a href="#" class="btn btn-primary mt-auto order-btn">Order Now</a>
+    </div>
+  </section>
+
+
+
+  <section class="ramzan-special">
+    <div class="container">
+      <h2>Ramzan Special / Frozen Special Items</h2>
+      <p class="highlight">👉 Don’t Miss Out – Limited Stock & Pre-order Today!</p>
+
+      <div class="special-items">
+        <div class="special-item">
+          <span class="icon">📦</span>
+          <h3>Ramzan Iftar Special Box</h3>
+          <p>Delicious Iftar treats prepared fresh with traditional recipes. Perfect for your family.</p>
+        </div>
+        <div class="special-item">
+          <span class="icon">⏰</span>
+          <h3>Pre-order</h3>
+          <p>Order 1–2 working days in advance to ensure timely delivery and freshness.</p>
+        </div>
+        <div class="special-item">
+          <span class="icon">🥘</span>
+          <h3>Custom Iftar Orders</h3>
+          <p>Order anything for Iftar! All items are homemade, hygienic, and full of authentic flavor.</p>
+        </div>
+      </div>
+
+
+    </div>
+  </section>
+
+<br><br><br>
+
+<section id="why-choose-us" class="why-choose-us py-5">
+  <div class="container text-center">
+    <h2 class="section-title">Why Choose Our Homemade Food?</h2>
+    <p class="section-subtitle">Quality, taste & trust in every bite</p>
+
+    <div class="row mt-5">
+      <div class="col-md-4">
+        <div class="feature-card">
+          <span class="emoji">🥗</span>
+          <h4>Fresh Ingredients</h4>
+          <p>We use hygienic, hand-picked ingredients prepared fresh daily.</p>
+        </div>
+      </div>
+
+      <div class="col-md-4">
+        <div class="feature-card">
+          <span class="emoji">👩‍🍳</span>
+          <h4>Pure Homemade Taste</h4>
+          <p>Cooked in home kitchens, not factories — just like family food.</p>
+        </div>
+      </div>
+
+      <div class="col-md-4">
+        <div class="feature-card">
+          <span class="emoji">⏰</span>
+          <h4>On-Time for Iftar</h4>
+          <p>Timely delivery so your Iftar is always stress-free.</p>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+
+<br><br>
+
+
+<section id="customer-reviews" class="reviews py-5 bg-light">
+  <div class="container text-center">
+    <h2 class="section-title">Loved by Our Customers</h2>
+
+    <div class="row mt-5">
+      <div class="col-md-4">
+        <div class="review-card">
+          <p class="stars">★★★★★</p>
+          <p>"Amazing taste and perfect packaging. Highly recommended!"</p>
+          <strong>– Ayesha</strong>
+        </div>
+      </div>
+
+      <div class="col-md-4">
+        <div class="review-card">
+          <p class="stars">★★★★★</p>
+          <p>"Best option for Ramzan Iftar. Fresh & delicious."</p>
+          <strong>– Ali</strong>
+        </div>
+      </div>
+
+      <div class="col-md-4">
+        <div class="review-card">
+          <p class="stars">★★★★★</p>
+          <p>"Homemade taste that reminds me of Ammi’s cooking."</p>
+          <strong>– Sana</strong>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+
+<footer class="site-footer">
+  <div class="container">
+    <div class="row">
+
+      <!-- Brand Info -->
+      <div class="col-md-4 footer-box">
+        <h3 class="footer-logo">Taj Foods</h3>
+        <p>
+          Delicious homemade meals prepared with love and fresh ingredients.
+          Perfect for Ramzan Iftar & daily cravings.
+        </p>
+      </div>
+
+      <!-- Quick Links -->
+      <div class="col-md-4 footer-box">
+        <h4>Quick Links</h4>
+        <ul class="footer-links">
+          <li><a href="#about">About Us</a></li>
+          <li><a href="#menu">Menu</a></li>
+          <li><a href="#how-to-order">How to Order</a></li>
+          <li><a href="#contact">Contact</a></li>
+        </ul>
+      </div>
+
+      <!-- Contact / WhatsApp -->
+      <div class="col-md-4 footer-box">
+        <h4>Order Now</h4>
+        <p>📍 Serving fresh homemade food</p>
+        <p>🕰️ Pre-order 1–2 days before</p>
+
+        <a href="https://wa.me/923007042217" class="footer-btn">
+          💬 Order on WhatsApp
+        </a>
+      </div>
+
+    </div>
+
+    <!-- Bottom Bar -->
+    <div class="footer-bottom">
+      <p>© 2026 Taj Foods. All Rights Reserved.</p>
+    </div>
+  </div>
+</footer>
+
+
+
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"></script>
+  <script src="script.js"></script>
+</body>
+
+</html>
